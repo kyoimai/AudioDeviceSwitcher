@@ -1,0 +1,5 @@
+pycaw
+comtypes
+customtkinter
+Pillow
+keyboard
