@@ -1,6 +1,7 @@
-venv/
-build/
-__pycache__/
-*.spec
-*.pyc
-dist/
+# 全て除外
+*
+
+# 以下のみ許可
+!README.md
+!dist/AudioDeviceSwitcher.exe
+!.gitignore
